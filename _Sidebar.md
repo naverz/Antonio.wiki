@@ -1,4 +1,4 @@
-- [Recommended usage](Recommended-usage)
+- [Usage without data binding](Usage-without-data-binding)
 - Additional component
     - [AntonioViewHolder](AntonioViewHolder)
 - Plug-in
