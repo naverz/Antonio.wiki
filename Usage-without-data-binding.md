@@ -1,4 +1,3 @@
-# Usage without data binding
 Sometimes, We cannot use data binding for a few reasons (e.g. Complicated view holder, The situation which doesn't use data binding).\
 For this situation, we support Antonio without data binding.
 
