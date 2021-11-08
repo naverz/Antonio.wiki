@@ -1,8 +1,0 @@
-- [Usage without data binding](Usage-without-data-binding)
-- [Additional tips for Data binding](Additional-tips-for-Data-binding)
-- [Additional component for Antonio](Additional-component-for-antonio)
-- Plug-in
-    - [ViewPager](ViewPager)
-    - [ViewPager2](ViewPager2)
-    - [Paging2](Paging2)
-    - [Paging3](Paging3)
