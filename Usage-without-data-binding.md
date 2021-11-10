@@ -5,9 +5,10 @@ For this situation, we support Antonio without data binding.
   <img src ="https://user-images.githubusercontent.com/15243641/134372911-2c71d7b8-9abb-4757-8991-46b6a3057763.png" width ="90">
 </p>
 
-- Implement `TypedViewHolder`. (TypedViewHolder implements RecyclerView.ViewHolder)
+- Implement `TypedViewHolder` (You can change this part to another [view dependencies](https://github.com/naverz/Antonio/wiki/Plug-in#view-dependencies) for ViewPager, ViewPager2).
 
   ```kotlin
+  // TypedViewHolder implements RecyclerView.ViewHolder
   class SmallContentViewHolder(parent: ViewGroup) :
       TypedViewHolder<ContentSmallModel>(
           itemView = LayoutInflater.from(parent.context)
