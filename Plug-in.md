@@ -7,7 +7,11 @@ Just change the adapter for view pager and the paging library!
 ```kotlin
    private fun initAdapter(){
         binding.recyclerView.adapter =
-            AntonioPagerAdapter<AntonioModel>().apply { currentList = viewModel.antonioModels }
+            AntonioPagerAdapter<AntonioModel>().apply { 
+                currentList = viewModel.antonioModels
+                // If you are gonna setup `TabLayout`, You should set titles.
+                titles = viewModel.titles
+            }
         viewModel.onDataSetChanged.observe(this) {
             binding.recyclerView.adapter?.notifyDataSetChanged()
         }
