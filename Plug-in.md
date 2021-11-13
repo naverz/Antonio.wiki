@@ -32,9 +32,15 @@ Just change the adapter for view pager and the paging library!
 
 * AntonioFragmentStateAdapter 
 ```kotlin
-   // Implement parcelable for your antonio model, if you want to use AntonioFragmentStateAdapter
+   // If you want to save your state when it's on system-initiated process death, Implement parcelable for your antonio model. 
    @Parcelize
-   data class AntonioParcelableModel() : AntonioBindingModel, Parcelable {
+   data class SomeAntonioParcelableModel() : AntonioBindingModel, Parcelable {
+       override fun layoutId(): Int = R.layout.fragment_antonio
+       override fun bindingVariableId(): Int = BR.model
+   }
+
+   // If you don't need to handle system-initiated process death, You just implement normal AntonioBindingModel.
+   data class SomeAntonioBindingModel() : AntonioBindingModel, Parcelable {
        override fun layoutId(): Int = R.layout.fragment_antonio
        override fun bindingVariableId(): Int = BR.model
    }
