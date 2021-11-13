@@ -101,3 +101,27 @@ LifecycleOwner, which is nearest from the view, will be automatically injected o
 <p align="center">
 <img src="https://user-images.githubusercontent.com/15243641/134387612-8217d441-6a1e-4e41-98f4-5368ca987890.png" width="300">
 </p>
+
+## ExecutePendingBindings
+Doing some changes to your binding does not mean that it will have an immediate effect on your View. Changing things in binding means that it'll be scheduled those changes to be applied in the nearest future. 
+
+But In some cases, You need to apply changes immediately. Then you can implement `requireExecutePendingBindings` method to return true  on your AntonioBindingModel. 
+
+e.g,) 
+```kotlin
+data class ContentSmallModel(
+    val id: String,
+    @DrawableRes val iconRes: Int,
+    val price: Int,
+    val onClick: (id: String) -> Unit,
+    val onLongClick: (id: String) -> Boolean,
+    val selectedIds: LiveData<Set<String>>
+) : AntonioBindingModel {
+    override fun layoutId(): Int = R.layout.view_holder_content_small
+    override fun bindingVariableId(): Int = BR.model
+    // Implementation
+    override fun requireExecutePendingBindings() = true
+}
+```
+
+**[Caution] It might not be as smooth as without this call, So You'd better implement this method when you really need it.**
