@@ -65,6 +65,13 @@ For this situation, we support Antonio without data binding.
    }
   ```
 
+- After the first build, Put init code for the annotation on Application's onCreate or Launch activity's onCreate.
+
+    ```kotlin
+    fun initialize(){
+         AntonioAnnotation.init()
+    }
+    ```
 
 <p align="center">
   <img src ="https://user-images.githubusercontent.com/15243641/134373020-e7b1f23d-1b10-406c-b180-63acdcb27215.png" width ="200">
