@@ -45,7 +45,7 @@ It would be not so easy to make AdapterView as a state in your view model becaus
  
 ## Dependency injection
 
-We inject dependencies for adapter notify APIs with Interface to RecyclerViewState, ViewPagerState for solving [the problems](https://github.com/naverz/Antonio/wiki/why-it-cannot-be-easy-to-be-a-state-for-adapterview-in-your-view-model).\
+We inject dependencies for adapter notify APIs with Interface to RecyclerViewState, ViewPagerState for solving [the problems](https://github.com/naverz/Antonio/wiki/AdapterView-state-(RecyclerView,-ViewPager)#why-adapterview-cannot-be-expressed-as-a-state-in-your-view-model).\
 Now You just notify in your view model and you also write some test code for your view model!
 
  <img src ="https://user-images.githubusercontent.com/15243641/141054050-997abba7-aa90-45b5-a61e-a574419b1707.png" width ="800">
