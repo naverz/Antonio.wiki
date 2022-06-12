@@ -83,7 +83,6 @@ For this situation, we support Antonio without data binding.
                 return@ViewHolderBuilder SmallContentViewHolder(parent)
             }
         )
-        // Don't forget to set the layout manager to your recycler view :)
         binding.recyclerView.layoutManager = GridLayoutManager(context,4)
         binding.recyclerView.adapter =
             AntonioAdapter(viewHolderContainer = localContainer)
