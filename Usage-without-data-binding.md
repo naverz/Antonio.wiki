@@ -36,7 +36,7 @@ For this situation, we support Antonio without data binding.
       }
   }
   ```
-- Create The model which is implemented `AntonioModel` to bind the model on your view holder.
+- Create the model which is implemented `AntonioModel` to bind the model on your view holder.
   ```kotlin
   data class ContentSmallModel(
     val id: String,
